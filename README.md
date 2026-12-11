@@ -20,7 +20,7 @@ This project provides a simple interface for encoding and decoding text using 25
 
 ## 📸 Project Screenshot
 
-![Base64 Encoder Decoder](screenshot.png)
+![Base64 Encoder Decoder](screenshot.png.jpeg)
 
 🚀 How to Run
 
